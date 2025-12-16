@@ -1,0 +1,14 @@
+body{
+    background-color: aqua  ;
+    background-image: url(IMG4.jpg);
+}
+table{
+    text-align:center ;
+    margin: auto;
+
+}
+a{
+    text-decoration: none;
+    text-decoration-color: rgb(181, 71, 255);
+    font-size: 25px;
+}
